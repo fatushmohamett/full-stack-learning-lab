@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Workspace API is simulated client-side in src/lib/fake-api.ts (pure handleRequest) — app must work self-contained with no backend.
+- Learner progress and blueprint persist via src/hooks/use-local-storage.ts (reads after hydration to avoid SSR mismatch).
